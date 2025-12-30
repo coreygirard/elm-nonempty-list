@@ -7,7 +7,7 @@ module List.Nonempty exposing
     , length, isSingleton, reverse, member, all, any, maximum, minimum, sum, product
     , append, concat, concatMap, map2, map3, map4, map5
     , sort, sortBy, sortWith
-    , head, tail, rest, last, uncons, unconsLast, take, drop, takeLast, dropLast, unzip2, unzip3
+    , head, tail, rest, last, uncons, unconsLast, take, drop, takeLast, dropLast, unzip2, unzip3, maybeToList
     )
 
 {-| A library for a non-empty list type. More obscure/specialized functions are found under Extra.
